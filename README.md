@@ -37,24 +37,6 @@ Create the Conda environment from the project root directory:
 conda env create -f environment.yaml
 ```
 
-Activate the environment:
-
-```bash
-conda activate black_white_model_comparison
-```
-
-Launch Jupyter:
-
-```bash
-jupyter lab
-```
-
-Then open and run:
-
-```text
-first_principle_black_box_model_comparison.ipynb
-```
-
 ## Notes
 
 This repository is intended as a compact modelling study comparing different levels of prior knowledge in system identification for a water tank system.
